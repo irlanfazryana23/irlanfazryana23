@@ -58,9 +58,6 @@ I build responsive web interfaces and practical Windows desktop utilities. I wor
     </td>
   </tr>
   <tr>
-    <td width="80" align="center">
-      <img src="https://raw.githubusercontent.com/irlanfazryana23/cctv-backup/main/cctv-logo.png" width="56" alt="CCTV Backup logo">
-    </td>
   </tr>
 </table>
 
